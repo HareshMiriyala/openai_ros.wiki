@@ -1,7 +1,9 @@
 Welcome to the openai_ros wiki!
 
 This is a fork of the actual openai_ros package used to collect experience from a gazebo simulator. 
-The openai_ros is a toolkit to start, restart, pause, stop existing gazebo simulations. In the current version, it does not support parallelizing the environment for collecting experience from multiple workers. 
+The openai_ros is a toolkit to start, restart, pause, stop existing gazebo simulations using ROS parameter servers. In the current version, it does not support parallelizing the environment for collecting experience from multiple workers. openai_ros acts like an interface between code and gazebo, and lets us use the gazebo simulator like an open ai gym environment (env.step(), env.reset(), etc..)
+
+Read this page before continuing further : [openai_ros](http://wiki.ros.org/openai_ros)
 
 Development consists of 2 stages. First stage is to define the robot, second stage is to define the task. 
 
