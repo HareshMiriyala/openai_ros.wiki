@@ -32,6 +32,10 @@ also clone the package haresh_segbot_hallway to access environment files,train a
 
 `git clone --recursive https://github.com/HareshMiriyala/haresh_segbot_hallway`  
 
+You will also need the launch file to start the simulation. delete the bwi folder in your catkin workspace and clone this forked repository : 
+
+`git clone https://github.com/HareshMiriyala/bwi` 
+
 then do a `catkin build` .
 
 **USAGE** : 
